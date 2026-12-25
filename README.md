@@ -1,22 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.webp">
-  <img src="img/banner-light.webp" alt="s1mwave. Делаю приложения для телефона" width="100%">
-</picture>
+<a href="https://s1mguard.ru"><img align="right" hspace="24" width="230" src="img/result.webp" alt="S1mGuard: мошенническое сообщение получило 100 из 100"></a>
 
-Независимый разработчик. Сейчас занят S1mGuard.
+Делаю приложения для телефона. Сейчас все силы уходят на **[S1mGuard](https://s1mguard.ru)**.
 
-## [S1mGuard](https://s1mguard.ru)
+Маме пишет «банк», дедушке звонит «следователь», вам пришла ссылка на посылку, которую вы не заказывали. S1mGuard смотрит на такое сообщение, ссылку или номер и говорит, похоже ли это на обман, почему и что делать дальше.
 
-Вам пришло странное сообщение или звонят «из банка». Вставьте текст, ссылку или номер, и приложение покажет, похоже ли это на обман и что делать. Проверяет прямо на телефоне, работает без интернета и без рекламы.
+Проверка идёт на самом телефоне и работает без интернета. Рекламы нет.
 
-<a href="https://s1mguard.ru"><img src="img/s1mguard.webp" alt="Три экрана S1mGuard: главная, результат проверки сообщения и подсказки во время звонка" width="100%"></a>
+[Попробовать в браузере](https://s1mguard.ru/try/)<br>
+[Скачать для Android и компьютера](https://s1mguard.ru/download/)
 
-[Скачать](https://s1mguard.ru/download/) для Android, Windows, macOS и Linux или [попробовать в браузере](https://s1mguard.ru/try/). Версия для магазинов приложений готовится.
+В магазины приложений пока готовлюсь.
 
-Советы, как не попасться, публикую в канале [t.me/s1mguard](https://t.me/s1mguard).
-
-## Обо мне
-
-Пишу на TypeScript и React Native, для отдельных частей беру Kotlin и Swift.
-
-Остальные проекты на [s1mwave.ru](https://s1mwave.ru), написать можно на hello@s1mwave.ru.
+Пишу на TypeScript и React Native, местами на Kotlin и Swift. Остальное есть на [s1mwave.ru](https://s1mwave.ru), почта hello@s1mwave.ru.
