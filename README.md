@@ -1,14 +1,18 @@
-<a href="https://s1mguard.ru"><img align="right" hspace="24" width="230" src="img/result.webp" alt="S1mGuard: мошенническое сообщение получило 100 из 100"></a>
+<img src="img/banner.webp" alt="s1mwave" width="100%">
 
-Делаю приложения для телефона. Сейчас все силы уходят на **[S1mGuard](https://s1mguard.ru)**.
+Делаю приложения для Android и iPhone. Люблю, когда программа работает прямо на телефоне: без рекламы, без обязательной регистрации и, если получается, без сервера.
 
-Маме пишет «банк», дедушке звонит «следователь», вам пришла ссылка на посылку, которую вы не заказывали. S1mGuard смотрит на такое сообщение, ссылку или номер и говорит, похоже ли это на обман, почему и что делать дальше.
+Пишу на TypeScript и React Native, местами на Kotlin и Swift. О том, что узнаю по дороге, рассказываю в [заметках](https://s1mwave.ru/notes/).
 
-Проверка идёт на самом телефоне и работает без интернета. Рекламы нет.
+### Что делаю
 
-[Попробовать в браузере](https://s1mguard.ru/try/)<br>
-[Скачать для Android и компьютера](https://s1mguard.ru/download/)
+[**Weckgram**](https://github.com/s1mwave/weckgram)<br>
+Неофициальный Telegram для iPhone: история правок, заметки к сообщениям, скрытые чаты.
 
-В магазины приложений пока готовлюсь.
+[**WeckMax**](https://github.com/s1mwave/weckmax)<br>
+Неофициальный клиент MAX для iPhone.
 
-Пишу на TypeScript и React Native, местами на Kotlin и Swift. Остальное есть на [s1mwave.ru](https://s1mwave.ru), почта hello@s1mwave.ru.
+[**S1mGuard**](https://s1mguard.ru)<br>
+Проверяет сообщения, ссылки и звонки на обман.
+
+Написать: [Telegram](https://t.me/s1mwave) или hello@s1mwave.ru
